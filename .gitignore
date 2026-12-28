@@ -1,0 +1,10 @@
+# Claves y configuración privada
+.env
+.env.*
+*.key
+*.pem
+
+# Datos de clientes
+clientes/
+*pedidos*.csv
+*.xlsx
